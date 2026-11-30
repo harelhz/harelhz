@@ -1,56 +1,40 @@
-"""The one list every profile graphic is drawn from. Edit here, then run build_assets.py."""
+"""The projects shown on the profile. Edit here, then run build_assets.py."""
 
 USER = "harelhz"
 
-# Stage -> (label, tagline, color). Order is the order on the coverage map.
-STAGES = {
-    "osint": ("OSINT", "find the people", "#d2a8ff"),
-    "exploit": ("EXPLOIT", "find the way in", "#ff7b72"),
-    "ai": ("AI AGENTS", "hijack the agent", "#e3b341"),
-    "detect": ("DETECT", "catch the phish", "#79c0ff"),
-    "protect": ("PROTECT", "block the tracker", "#56d364"),
-    "off": ("OFF-DUTY", "", "#8b949e"),
-}
+HEADLINE = "Open-source security tools"
+FOCUS = "AI agent security · exploit research · phishing triage · OSINT · browser privacy"
 
 LANG_COLORS = {"Python": "#3572A5", "TypeScript": "#3178c6", "HTML": "#e34c26", "GLSL": "#5686a5"}
 
-# port: the "open port" the tool listens on in the header scan (each one is a small joke).
-# blurb: header VERSION column (<= 48 chars). desc: card text. tags: card footer.
+# desc: what it is (<= 2 short lines). detail: the concrete, checkable facts (<= 2 lines).
 TOOLS = [
-    dict(name="deputy", repo="deputy", port=6274, stage="ai", lang="Python",
-         blurb="MCP tool poisoning & agent attack paths",
-         desc="Maps confused-deputy attack paths, tool poisoning and rug pulls across MCP servers.",
-         tags=["SARIF", "OWASP LLM", "MITRE ATLAS"]),
-    dict(name="sploitscout", repo="sploitscout", port=31337, stage="exploit", lang="Python",
-         blurb="nmap -> exploits -> ranked",
-         desc="Scans a target, then finds and ranks the public exploits for each exact service version.",
-         tags=["Exploit-DB", "Metasploit", "GitHub PoCs"]),
-    dict(name="dayag", repo="dayag", port=25, stage="detect", lang="Python",
-         blurb="phishing triage: SPF/DKIM/DMARC, ATT&CK",
-         desc="Phishing email analyzer for SOC triage: a verdict, the evidence behind it, and the IOCs.",
-         tags=["70 rules", "ATT&CK", "STIX"]),
-    dict(name="webprobe", repo="webprobe", port=443, stage="exploit", lang="Python",
-         blurb="non-destructive web app scanner",
-         desc="Async, non-destructive web application scanner, with a vulnerable practice lab built in.",
-         tags=["TLS & headers", "XSS / SQLi", "reports"]),
-    dict(name="avatartrace", repo="avatartrace", port=8080, stage="osint", lang="Python",
-         blurb="who else uses this profile picture?",
-         desc="One profile picture in, every account using it out. For catfish and impersonator hunting.",
-         tags=["reverse image", "hash match", "face match"]),
-    dict(name="echoscope", repo="echoscope", port=1984, stage="osint", lang="Python",
-         blurb="coordinated influence campaigns on Telegram",
-         desc="Detects coordinated influence campaigns: the same message, pushed by many channels at once.",
-         tags=["near-duplicates", "bursts", "networks"]),
-    dict(name="shomer", repo="shomer", port=80, stage="protect", lang="TypeScript",
-         blurb="ads, trackers, fingerprinting: blocked",
-         desc="Blocks ads, learns new trackers, defeats fingerprinting and rejects cookie banners.",
-         tags=["Chrome", "Firefox", "Manifest V3"]),
-    dict(name="sock-puppet", repo="israeli-sock-puppet-generator", port=2600, stage="osint", lang="HTML",
-         blurb="consistent Israeli OSINT personas",
-         desc="Generates consistent Israeli research personas for OSINT. Runs offline, in one HTML file.",
-         tags=["Hebrew + English", "timeline", "live demo"]),
-    dict(name="arch-kde-rice", repo="arch-kde-rice", port=6000, stage="off", lang="GLSL",
-         blurb="Arch + KDE Plasma 6 desktop rice",
-         desc="My Arch + KDE Plasma 6 desktop: Ghostty, Starship and kinetic KWin effects.",
-         tags=["dotfiles", "KDE Plasma 6", "KWin effects"]),
+    dict(name="deputy", repo="deputy", area="AI security", lang="Python", license="MIT",
+         desc="Security scanner for MCP servers and the AI agents that load them.",
+         detail="Finds tool poisoning, cross-server attack paths and rug pulls. Findings map to OWASP LLM Top 10 and MITRE ATLAS."),
+    dict(name="sploitscout", repo="sploitscout", area="Offensive", lang="Python", license="MIT",
+         desc="Turns an nmap scan into ranked, version-matched public exploits.",
+         detail="Searches Exploit-DB, Metasploit and GitHub PoCs, and resolves version ranges like < 5.13 or 5.12.x."),
+    dict(name="dayag", repo="dayag", area="Detection", lang="Python", license="MIT",
+         desc="Phishing email analyzer for SOC triage.",
+         detail="70 detection rules mapped to MITRE ATT&CK. Catches forged auth headers and lookalike domains."),
+    dict(name="webprobe", repo="webprobe", area="Offensive", lang="Python", license="MIT",
+         desc="Non-destructive web application security scanner.",
+         detail="Async engine with soft-404 fingerprinting and baseline diffing to keep false positives down."),
+    dict(name="avatartrace", repo="avatartrace", area="OSINT", lang="Python", license="MIT",
+         desc="Finds the accounts that reuse a profile picture.",
+         detail="Reverse-image discovery, then local hash and face verification. Checks usernames across 68 platforms."),
+    dict(name="echoscope", repo="echoscope", area="OSINT", lang="Python", license="Apache-2.0",
+         desc="Detects coordinated influence campaigns on Telegram.",
+         detail="Near-duplicate text and image matching, burst detection and network analysis."),
+    dict(name="shomer", repo="shomer", area="Privacy", lang="TypeScript", license="GPL-3.0",
+         desc="Privacy extension for Chrome and Firefox.",
+         detail="Compiles about 156,000 filters into native Manifest V3 rules. Learns trackers, blocks fingerprinting."),
+    dict(name="sock-puppet generator", repo="israeli-sock-puppet-generator", area="OSINT", lang="HTML", license="MIT",
+         desc="Consistent Israeli research personas for OSINT investigations.",
+         detail="Names, service history, education and calendar that fit together. Runs offline in a single HTML file."),
 ]
+
+EXTRA = dict(name="arch-kde-rice", repo="arch-kde-rice", area="Desktop", lang="GLSL", license="MIT",
+             desc="My Arch Linux + KDE Plasma 6 desktop.",
+             detail="Ghostty, Starship, kinetic KWin effects and a one-command installer.")
