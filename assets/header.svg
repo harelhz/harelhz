@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="491" viewBox="0 0 840 491" role="img" aria-label="Terminal running nmap against harel. Open ports: 25 dayag (phishing triage: SPF/DKIM/DMARC, ATT&amp;CK), 80 shomer (ads, trackers, fingerprinting: blocked), 443 webprobe (non-destructive web app scanner), 1984 echoscope (coordinated influence campaigns on Telegram), 2600 sock-puppet (consistent Israeli OSINT personas), 6000 arch-kde-rice (Arch + KDE Plasma 6 desktop rice), 6274 deputy (MCP tool poisoning &amp; agent attack paths), 8080 avatartrace (who else uses this profile picture?), 31337 sploitscout (nmap -&gt; exploits -&gt; ranked)" font-family='ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"JetBrains Mono","DejaVu Sans Mono","Liberation Mono",monospace'>
+<style>.r{opacity:0}@keyframes show{to{opacity:1}}@keyframes blink{50%{opacity:0}}.typer{animation:type 1.36s steps(21) 0.5s forwards}.tcur{animation:type 1.36s steps(21) 0.5s forwards, gone 0s 2.12s forwards}@keyframes type{to{transform:translateX(176.4px)}}@keyframes gone{to{opacity:0}}.d1{animation:show 0s 2.31s forwards}.d2{animation:show 0s 2.81s forwards}.d3{animation:show 0s 2.92s forwards}.d4{animation:show 0s 2.92s forwards}.d5{animation:show 0s 3.26s forwards}.d6{animation:show 0s 3.48s forwards}.d7{animation:show 0s 3.71s forwards}.d8{animation:show 0s 3.93s forwards}.d9{animation:show 0s 4.15s forwards}.d10{animation:show 0s 4.37s forwards}.d11{animation:show 0s 4.58s forwards}.d12{animation:show 0s 4.80s forwards}.d13{animation:show 0s 5.02s forwards}.d14{animation:show 0s 5.24s forwards}.d15{animation:show 0s 5.54s forwards}.d16{animation:show 0s 5.89s forwards}.d17{animation:show 0s 6.29s forwards}.cur{animation:show 0s 6.29s forwards, blink 1.06s steps(1) 6.29s infinite}
+@media (prefers-reduced-motion: reduce) {
+  .r { opacity: 1 !important; animation: none !important; }
+  .typer, .tcur { display: none; }
+  .move { animation: none !important; opacity: 0 !important; }
+}</style>
+<rect x="0.5" y="0.5" width="839" height="490" rx="12" fill="#0b0f14" stroke="#30363d"/>
+<path d="M1 40 H839" stroke="#30363d"/>
+<circle cx="22" cy="20.5" r="6" fill="#ff5f57"/>
+<circle cx="42" cy="20.5" r="6" fill="#febc2e"/>
+<circle cx="62" cy="20.5" r="6" fill="#28c840"/>
+<text x="420" y="25" font-size="12" fill="#6e7681" textLength="129.6" lengthAdjust="spacingAndGlyphs" text-anchor="middle">harel@127.0.0.1: ~</text>
+<text x="26" y="74" font-size="14" fill="#3fb950" textLength="126.0" lengthAdjust="spacingAndGlyphs" font-weight="bold">harel@127.0.0.1</text>
+<text x="160.4" y="74" font-size="14" fill="#58a6ff" textLength="8.4" lengthAdjust="spacingAndGlyphs" font-weight="bold">~</text>
+<text x="177.2" y="74" font-size="14" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs">$</text>
+<text x="194" y="74" font-size="14" fill="#e6edf3" textLength="176.4" lengthAdjust="spacingAndGlyphs">nmap -sV --open harel</text>
+<rect class="typer" x="193.0" y="60.0" width="180.4" height="23" fill="#0b0f14"/>
+<rect class="tcur" x="194.0" y="61.0" width="8.4" height="17" fill="#c9d1d9"/>
+<text x="26" y="97" font-size="14" fill="#6e7681" textLength="327.6" lengthAdjust="spacingAndGlyphs" class="r d1">Starting Nmap 7.95 ( https://nmap.org )</text>
+<text x="26" y="120" font-size="14" fill="#c9d1d9" textLength="319.2" lengthAdjust="spacingAndGlyphs" class="r d2">Nmap scan report for harel (127.0.0.1)</text>
+<text x="26" y="143" font-size="14" fill="#6e7681" textLength="252.0" lengthAdjust="spacingAndGlyphs" class="r d3">Host is up (0.00042s latency).</text>
+<text x="26" y="189" font-size="14" fill="#8b949e" textLength="33.6" lengthAdjust="spacingAndGlyphs" font-weight="bold" class="r d5">PORT</text>
+<text x="118.4" y="189" font-size="14" fill="#8b949e" textLength="42.0" lengthAdjust="spacingAndGlyphs" font-weight="bold" class="r d5">STATE</text>
+<text x="177.2" y="189" font-size="14" fill="#8b949e" textLength="58.8" lengthAdjust="spacingAndGlyphs" font-weight="bold" class="r d5">SERVICE</text>
+<text x="303.2" y="189" font-size="14" fill="#8b949e" textLength="58.8" lengthAdjust="spacingAndGlyphs" font-weight="bold" class="r d5">VERSION</text>
+<text x="26" y="212" font-size="14" fill="#c9d1d9" textLength="50.4" lengthAdjust="spacingAndGlyphs" class="r d6">25/tcp</text>
+<text x="118.4" y="212" font-size="14" fill="#3fb950" textLength="33.6" lengthAdjust="spacingAndGlyphs" class="r d6">open</text>
+<text x="177.2" y="212" font-size="14" fill="#79c0ff" textLength="42.0" lengthAdjust="spacingAndGlyphs" font-weight="bold" class="r d6">dayag</text>
+<text x="303.2" y="212" font-size="14" fill="#8b949e" textLength="327.6" lengthAdjust="spacingAndGlyphs" class="r d6">phishing triage: SPF/DKIM/DMARC, ATT&amp;CK</text>
+<text x="26" y="235" font-size="14" fill="#c9d1d9" textLength="50.4" lengthAdjust="spacingAndGlyphs" class="r d7">80/tcp</text>
+<text x="118.4" y="235" font-size="14" fill="#3fb950" textLength="33.6" lengthAdjust="spacingAndGlyphs" class="r d7">open</text>
+<text x="177.2" y="235" font-size="14" fill="#56d364" textLength="50.4" lengthAdjust="spacingAndGlyphs" font-weight="bold" class="r d7">shomer</text>
+<text x="303.2" y="235" font-size="14" fill="#8b949e" textLength="319.2" lengthAdjust="spacingAndGlyphs" class="r d7">ads, trackers, fingerprinting: blocked</text>
+<text x="26" y="258" font-size="14" fill="#c9d1d9" textLength="58.8" lengthAdjust="spacingAndGlyphs" class="r d8">443/tcp</text>
+<text x="118.4" y="258" font-size="14" fill="#3fb950" textLength="33.6" lengthAdjust="spacingAndGlyphs" class="r d8">open</text>
+<text x="177.2" y="258" font-size="14" fill="#ff7b72" textLength="67.2" lengthAdjust="spacingAndGlyphs" font-weight="bold" class="r d8">webprobe</text>
+<text x="303.2" y="258" font-size="14" fill="#8b949e" textLength="260.4" lengthAdjust="spacingAndGlyphs" class="r d8">non-destructive web app scanner</text>
+<text x="26" y="281" font-size="14" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs" class="r d9">1984/tcp</text>
+<text x="118.4" y="281" font-size="14" fill="#3fb950" textLength="33.6" lengthAdjust="spacingAndGlyphs" class="r d9">open</text>
+<text x="177.2" y="281" font-size="14" fill="#d2a8ff" textLength="75.6" lengthAdjust="spacingAndGlyphs" font-weight="bold" class="r d9">echoscope</text>
+<text x="303.2" y="281" font-size="14" fill="#8b949e" textLength="361.2" lengthAdjust="spacingAndGlyphs" class="r d9">coordinated influence campaigns on Telegram</text>
+<text x="26" y="304" font-size="14" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs" class="r d10">2600/tcp</text>
+<text x="118.4" y="304" font-size="14" fill="#3fb950" textLength="33.6" lengthAdjust="spacingAndGlyphs" class="r d10">open</text>
+<text x="177.2" y="304" font-size="14" fill="#d2a8ff" textLength="92.4" lengthAdjust="spacingAndGlyphs" font-weight="bold" class="r d10">sock-puppet</text>
+<text x="303.2" y="304" font-size="14" fill="#8b949e" textLength="277.2" lengthAdjust="spacingAndGlyphs" class="r d10">consistent Israeli OSINT personas</text>
+<text x="26" y="327" font-size="14" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs" class="r d11">6000/tcp</text>
+<text x="118.4" y="327" font-size="14" fill="#3fb950" textLength="33.6" lengthAdjust="spacingAndGlyphs" class="r d11">open</text>
+<text x="177.2" y="327" font-size="14" fill="#8b949e" textLength="109.2" lengthAdjust="spacingAndGlyphs" font-weight="bold" class="r d11">arch-kde-rice</text>
+<text x="303.2" y="327" font-size="14" fill="#8b949e" textLength="268.8" lengthAdjust="spacingAndGlyphs" class="r d11">Arch + KDE Plasma 6 desktop rice</text>
+<text x="26" y="350" font-size="14" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs" class="r d12">6274/tcp</text>
+<text x="118.4" y="350" font-size="14" fill="#3fb950" textLength="33.6" lengthAdjust="spacingAndGlyphs" class="r d12">open</text>
+<text x="177.2" y="350" font-size="14" fill="#e3b341" textLength="50.4" lengthAdjust="spacingAndGlyphs" font-weight="bold" class="r d12">deputy</text>
+<text x="303.2" y="350" font-size="14" fill="#8b949e" textLength="327.6" lengthAdjust="spacingAndGlyphs" class="r d12">MCP tool poisoning &amp; agent attack paths</text>
+<text x="26" y="373" font-size="14" fill="#c9d1d9" textLength="67.2" lengthAdjust="spacingAndGlyphs" class="r d13">8080/tcp</text>
+<text x="118.4" y="373" font-size="14" fill="#3fb950" textLength="33.6" lengthAdjust="spacingAndGlyphs" class="r d13">open</text>
+<text x="177.2" y="373" font-size="14" fill="#d2a8ff" textLength="92.4" lengthAdjust="spacingAndGlyphs" font-weight="bold" class="r d13">avatartrace</text>
+<text x="303.2" y="373" font-size="14" fill="#8b949e" textLength="294.0" lengthAdjust="spacingAndGlyphs" class="r d13">who else uses this profile picture?</text>
+<text x="26" y="396" font-size="14" fill="#c9d1d9" textLength="75.6" lengthAdjust="spacingAndGlyphs" class="r d14">31337/tcp</text>
+<text x="118.4" y="396" font-size="14" fill="#3fb950" textLength="33.6" lengthAdjust="spacingAndGlyphs" class="r d14">open</text>
+<text x="177.2" y="396" font-size="14" fill="#ff7b72" textLength="92.4" lengthAdjust="spacingAndGlyphs" font-weight="bold" class="r d14">sploitscout</text>
+<text x="303.2" y="396" font-size="14" fill="#8b949e" textLength="218.4" lengthAdjust="spacingAndGlyphs" class="r d14">nmap -&gt; exploits -&gt; ranked</text>
+<text x="26" y="442" font-size="14" fill="#6e7681" textLength="495.6" lengthAdjust="spacingAndGlyphs" class="r d16">Nmap done: 1 IP address (1 host up) scanned in 5.89 seconds</text>
+<text x="26" y="465" font-size="14" fill="#3fb950" textLength="126.0" lengthAdjust="spacingAndGlyphs" font-weight="bold" class="r d17">harel@127.0.0.1</text>
+<text x="160.4" y="465" font-size="14" fill="#58a6ff" textLength="8.4" lengthAdjust="spacingAndGlyphs" font-weight="bold" class="r d17">~</text>
+<text x="177.2" y="465" font-size="14" fill="#c9d1d9" textLength="8.4" lengthAdjust="spacingAndGlyphs" class="r d17">$</text>
+<rect class="r cur" x="194.0" y="452.0" width="8.4" height="17" fill="#c9d1d9"/>
+</svg>

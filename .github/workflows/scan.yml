@@ -1,0 +1,39 @@
+name: scan
+
+# Redraws the contribution graph as a port scan and publishes it to the `output` branch,
+# so main's history stays clean. The README loads it from there.
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/scan.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scan
+  cancel-in-progress: true
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Draw the scan
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/scan.py --out "$RUNNER_TEMP/scan.svg"
+
+      - name: Publish to the output branch
+        run: |
+          git switch --orphan output
+          cp "$RUNNER_TEMP/scan.svg" scan.svg
+          git add scan.svg
+          git -c user.name="github-actions[bot]" \
+              -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+              commit -qm "Update contribution scan"
+          git push -qf origin output

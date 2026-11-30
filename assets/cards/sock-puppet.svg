@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="178" viewBox="0 0 420 178" role="img" aria-label="sock-puppet: Generates consistent Israeli research personas for OSINT. Runs offline, in one HTML file." font-family='ui-monospace,SFMono-Regular,"SF Mono",Menlo,Consolas,"JetBrains Mono","DejaVu Sans Mono","Liberation Mono",monospace'>
+<style></style>
+<clipPath id="c"><rect x="0" y="0" width="420" height="168" rx="12"/></clipPath>
+<g clip-path="url(#c)"><rect width="420" height="168" fill="#0b0f14"/><rect width="4" height="168" fill="#d2a8ff"/></g>
+<rect x="0.5" y="0.5" width="419" height="167" rx="12" fill="none" stroke="#30363d"/>
+<text x="24" y="32" font-size="12" fill="#6e7681" textLength="57.6" lengthAdjust="spacingAndGlyphs">2600/tcp</text>
+<text x="88.8" y="32" font-size="12" fill="#3fb950" textLength="28.8" lengthAdjust="spacingAndGlyphs">open</text>
+<text x="396" y="32" font-size="11" fill="#d2a8ff" textLength="33.0" lengthAdjust="spacingAndGlyphs" font-weight="bold" text-anchor="end">OSINT</text>
+<text x="24" y="66" font-size="24" fill="#e6edf3" textLength="158.4" lengthAdjust="spacingAndGlyphs" font-weight="bold">sock-puppet</text>
+<text x="24" y="94" font-size="12.5" fill="#8b949e" textLength="345.0" lengthAdjust="spacingAndGlyphs">Generates consistent Israeli research personas</text>
+<text x="24" y="113" font-size="12.5" fill="#8b949e" textLength="315.0" lengthAdjust="spacingAndGlyphs">for OSINT. Runs offline, in one HTML file.</text>
+<text x="24" y="146" font-size="11.5" fill="#6e7681" textLength="269.1" lengthAdjust="spacingAndGlyphs">Hebrew + English · timeline · live demo</text>
+<circle cx="358.4" cy="142" r="5" fill="#e34c26"/>
+<text x="368.4" y="146" font-size="11.5" fill="#8b949e" textLength="27.6" lengthAdjust="spacingAndGlyphs">HTML</text>
+</svg>
