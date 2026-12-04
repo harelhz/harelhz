@@ -1,16 +1,11 @@
-### Open-source security tools
-
-AI agent security · exploit research · phishing triage · OSINT · browser privacy
-
-<p>
-  <a href="https://github.com/harelhz/deputy"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/deputy-dark.svg"><img src="assets/cards/deputy-light.svg" width="49%" alt="deputy: Security scanner for MCP servers and the AI agents that load them. Finds tool poisoning, cross-server attack paths and rug pulls. Findings map to OWASP LLM Top 10 and MITRE ATLAS."></picture></a>
-  <a href="https://github.com/harelhz/sploitscout"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/sploitscout-dark.svg"><img src="assets/cards/sploitscout-light.svg" width="49%" alt="sploitscout: Turns an nmap scan into ranked, version-matched public exploits. Searches Exploit-DB, Metasploit and GitHub PoCs, and resolves version ranges like &lt; 5.13 or 5.12.x."></picture></a>
-  <a href="https://github.com/harelhz/dayag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/dayag-dark.svg"><img src="assets/cards/dayag-light.svg" width="49%" alt="dayag: Phishing email analyzer for SOC triage. 70 detection rules mapped to MITRE ATT&amp;CK. Catches forged auth headers and lookalike domains."></picture></a>
-  <a href="https://github.com/harelhz/webprobe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/webprobe-dark.svg"><img src="assets/cards/webprobe-light.svg" width="49%" alt="webprobe: Non-destructive web application security scanner. Async engine with soft-404 fingerprinting and baseline diffing to keep false positives down."></picture></a>
-  <a href="https://github.com/harelhz/avatartrace"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/avatartrace-dark.svg"><img src="assets/cards/avatartrace-light.svg" width="49%" alt="avatartrace: Finds the accounts that reuse a profile picture. Reverse-image discovery, then local hash and face verification. Checks usernames across 68 platforms."></picture></a>
-  <a href="https://github.com/harelhz/echoscope"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/echoscope-dark.svg"><img src="assets/cards/echoscope-light.svg" width="49%" alt="echoscope: Detects coordinated influence campaigns on Telegram. Near-duplicate text and image matching, burst detection and network analysis."></picture></a>
-  <a href="https://github.com/harelhz/shomer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/shomer-dark.svg"><img src="assets/cards/shomer-light.svg" width="49%" alt="shomer: Privacy extension for Chrome and Firefox. Compiles about 156,000 filters into native Manifest V3 rules. Learns trackers, blocks fingerprinting."></picture></a>
-  <a href="https://github.com/harelhz/israeli-sock-puppet-generator"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/israeli-sock-puppet-generator-dark.svg"><img src="assets/cards/israeli-sock-puppet-generator-light.svg" width="49%" alt="sock-puppet generator: Consistent Israeli research personas for OSINT investigations. Names, service history, education and calendar that fit together. Runs offline in a single HTML file."></picture></a>
-</p>
-
-<sub>Also: <a href="https://github.com/harelhz/arch-kde-rice">arch-kde-rice</a>, my Arch Linux + KDE Plasma 6 desktop.</sub>
+<p
+  ><img src="assets/header.svg" width="100%" alt="Open-source security tools. AI agent security · exploit research · phishing triage · OSINT · browser privacy"
+  ><a href="https://github.com/harelhz/deputy"><img src="assets/cards/deputy.svg" width="50%" alt="deputy: Security scanner for MCP servers and AI agents"></a
+  ><a href="https://github.com/harelhz/sploitscout"><img src="assets/cards/sploitscout.svg" width="50%" alt="sploitscout: Turns an nmap scan into ranked public exploits"></a
+  ><a href="https://github.com/harelhz/dayag"><img src="assets/cards/dayag.svg" width="50%" alt="dayag: Phishing email analyzer for SOC triage"></a
+  ><a href="https://github.com/harelhz/webprobe"><img src="assets/cards/webprobe.svg" width="50%" alt="webprobe: Non-destructive web app security scanner"></a
+  ><a href="https://github.com/harelhz/avatartrace"><img src="assets/cards/avatartrace.svg" width="50%" alt="avatartrace: Finds accounts reusing a profile picture"></a
+  ><a href="https://github.com/harelhz/echoscope"><img src="assets/cards/echoscope.svg" width="50%" alt="echoscope: Detects coordinated campaigns on Telegram"></a
+  ><a href="https://github.com/harelhz/shomer"><img src="assets/cards/shomer.svg" width="50%" alt="shomer: Privacy extension for Chrome and Firefox"></a
+  ><a href="https://github.com/harelhz/israeli-sock-puppet-generator"><img src="assets/cards/israeli-sock-puppet-generator.svg" width="50%" alt="sock-puppet generator: Consistent research personas for OSINT"></a
+></p>
