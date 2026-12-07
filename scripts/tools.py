@@ -8,6 +8,10 @@ SUBTITLE = "AI agent security · exploit research · phishing triage · OSINT ·
 # short: the one line on the profile card.
 # area, desc, detail, lang, license: used by social.py for each repo's social preview image.
 TOOLS = [
+    dict(name="adpath", repo="adpath", area="Offensive", lang="Python", license="MIT",
+         short="AD attack paths and the fewest fixes to close them",
+         desc="Active Directory attack path analyzer with min-cut remediation.",
+         detail="Imports SharpHound, ranks routes to Domain Admin by ATT&CK technique, and computes the fewest fixes that close them all."),
     dict(name="deputy", repo="deputy", area="AI security", lang="Python", license="MIT",
          short="Security scanner for MCP servers and AI agents",
          desc="Security scanner for MCP servers and the AI agents that load them.",
