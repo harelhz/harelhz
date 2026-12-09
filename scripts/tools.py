@@ -2,6 +2,7 @@
 
 USER = "harelhz"
 
+INTRO = "Hi, I'm Harel. I build open-source security tools for both sides: attacking and defending."
 HEADLINE = "Open-source security tools"
 SUBTITLE = "AI agent security · exploit research · phishing triage · OSINT · browser privacy"
 

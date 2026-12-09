@@ -1,3 +1,5 @@
+Hi, I'm Harel. I build open-source security tools for both sides: attacking and defending.
+
 ### Open-source security tools
 
 AI agent security · exploit research · phishing triage · OSINT · browser privacy
