@@ -1,4 +1,4 @@
-I'm Harel. I build open-source security tools for both sides: attacking and defending.
+Building open-source security tools for both red and blue.
 
 ### Open-source security tools
 
