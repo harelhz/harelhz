@@ -3,7 +3,6 @@
 USER = "harelhz"
 
 INTRO = "Building open-source security tools for both red and blue."
-HEADLINE = "Open-source security tools"
 SUBTITLE = "AI agent security · exploit research · phishing triage · OSINT · browser privacy"
 
 # short: the one line on the profile card.

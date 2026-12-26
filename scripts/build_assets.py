@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from pathlib import Path
 
-from tools import HEADLINE, INTRO, SUBTITLE, TOOLS, USER
+from tools import INTRO, SUBTITLE, TOOLS, USER
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -46,7 +46,7 @@ def wrap(s: str, size: float, width: float) -> list[str]:
 
 
 def readme() -> str:
-    L = [INTRO, "", f"### {HEADLINE}", "", SUBTITLE, ""]
+    L = [INTRO, "", SUBTITLE, ""]
     for tool in TOOLS:
         L.append(f'- **[{tool["name"]}](https://github.com/{USER}/{tool["repo"]})**: {tool["short"]}')
     return "\n".join(L) + "\n"

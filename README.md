@@ -1,7 +1,5 @@
 Building open-source security tools for both red and blue.
 
-### Open-source security tools
-
 AI agent security · exploit research · phishing triage · OSINT · browser privacy
 
 - **[adpath](https://github.com/harelhz/adpath)**: AD attack paths and the fewest fixes to close them
