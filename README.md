@@ -6,8 +6,10 @@ AI agent security · exploit research · phishing triage · OSINT · browser pri
 
 - **[adpath](https://github.com/harelhz/adpath)**: AD attack paths and the fewest fixes to close them
 - **[deputy](https://github.com/harelhz/deputy)**: Security scanner for MCP servers and AI agents
-- **[sploitscout](https://github.com/harelhz/sploitscout)**: Turns an nmap scan into ranked public exploits
+- **[pwnradar](https://github.com/harelhz/pwnradar)**: Finds every open port, what runs on it and the exploits that fit
+- **[claude-red-team](https://github.com/harelhz/claude-red-team)**: Scope-gated Claude Code skills for authorized pentesting
 - **[dayag](https://github.com/harelhz/dayag)**: Phishing email analyzer for SOC triage
+- **[pulsehunt](https://github.com/harelhz/pulsehunt)**: Finds malware beacons in network captures by their timing
 - **[webprobe](https://github.com/harelhz/webprobe)**: Non-destructive web app security scanner
 - **[avatartrace](https://github.com/harelhz/avatartrace)**: Finds accounts reusing a profile picture
 - **[echoscope](https://github.com/harelhz/echoscope)**: Detects coordinated campaigns on Telegram

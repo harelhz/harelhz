@@ -2,7 +2,7 @@
 
 USER = "harelhz"
 
-INTRO = "Hi, I'm Harel. I build open-source security tools for both sides: attacking and defending."
+INTRO = "Building open-source security tools for both red and blue."
 HEADLINE = "Open-source security tools"
 SUBTITLE = "AI agent security · exploit research · phishing triage · OSINT · browser privacy"
 
@@ -17,14 +17,22 @@ TOOLS = [
          short="Security scanner for MCP servers and AI agents",
          desc="Security scanner for MCP servers and the AI agents that load them.",
          detail="Finds tool poisoning, cross-server attack paths and rug pulls. Maps to OWASP LLM Top 10 and MITRE ATLAS."),
-    dict(name="sploitscout", repo="sploitscout", area="Offensive", lang="Python", license="MIT",
-         short="Turns an nmap scan into ranked public exploits",
-         desc="Turns an nmap scan into ranked, version-matched public exploits.",
-         detail="Searches Exploit-DB, Metasploit and GitHub PoCs, and resolves version ranges like < 5.13 or 5.12.x."),
+    dict(name="pwnradar", repo="pwnradar", area="Offensive", lang="Rust", license="MIT",
+         short="Finds every open port, what runs on it and the exploits that fit",
+         desc="Every open port, what runs on it, and the best way in.",
+         detail="Scans all 65,535 TCP ports and ranks matching exploits from Exploit-DB, Metasploit and GitHub."),
+    dict(name="claude-red-team", repo="claude-red-team", area="AI security", lang="Markdown", license="MIT",
+         short="Scope-gated Claude Code skills for authorized pentesting",
+         desc="Scope-gated Claude Code skills for authorized pentesting.",
+         detail="Checks a written scope before touching a target, logs every command and turns the notes into a report."),
     dict(name="dayag", repo="dayag", area="Detection", lang="Python", license="MIT",
          short="Phishing email analyzer for SOC triage",
          desc="Phishing email analyzer for SOC triage.",
          detail="70 detection rules mapped to MITRE ATT&CK. Catches forged auth headers and lookalike domains."),
+    dict(name="pulsehunt", repo="pulsehunt", area="Detection", lang="Python", license="MIT",
+         short="Finds malware beacons in network captures by their timing",
+         desc="Finds malware by its heartbeat.",
+         detail="Explainable C2 beacon detection in pcap files, tested on real botnet traffic."),
     dict(name="webprobe", repo="webprobe", area="Offensive", lang="Python", license="MIT",
          short="Non-destructive web app security scanner",
          desc="Non-destructive web application security scanner.",
