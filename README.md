@@ -3,7 +3,7 @@ Building open-source security tools for both red and blue.
 AI agent security · exploit research · phishing triage · OSINT · browser privacy
 
 - **[adpath](https://github.com/harelhz/adpath)**: AD attack paths and the fewest fixes to close them
-- **[deputy](https://github.com/harelhz/deputy)**: Security scanner for MCP servers and AI agents
+- **[pincer](https://github.com/harelhz/pincer)**: Port scan, web fuzz, web scan, DNS and privesc audit in one fast binary
 - **[pwnradar](https://github.com/harelhz/pwnradar)**: Finds every open port, what runs on it and the exploits that fit
 - **[claude-red-team](https://github.com/harelhz/claude-red-team)**: Scope-gated Claude Code skills for authorized pentesting
 - **[dayag](https://github.com/harelhz/dayag)**: Phishing email analyzer for SOC triage
